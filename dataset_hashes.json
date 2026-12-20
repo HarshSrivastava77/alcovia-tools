@@ -1,0 +1,38 @@
+[
+    {
+        "file":  "coaches.json",
+        "Hash":  "914DB14E6F5C9A0007FE8D8D3A9BCBF0968822794564DF96D195BCBB4259AF22"
+    },
+    {
+        "file":  "faqs.json",
+        "Hash":  "83B3142EAA3DF6D6F42D6CCDD5C4C4823AA33FC27BA498520D376083558F2616"
+    },
+    {
+        "file":  "meta.json",
+        "Hash":  "144C3951AD009EFB0AD19AB9BBC9DB056652B80977910807AFCE2FEA0D07C28D"
+    },
+    {
+        "file":  "parents.json",
+        "Hash":  "7C06576F38D1FF8145C4F805B6FAA562D57DDD65D6C9338986BD16AB8B9DBB5D"
+    },
+    {
+        "file":  "progress_logs.json",
+        "Hash":  "CA03607E5DF902E27BAFA9EDFC2A4FCB69B3A40200D02EB8C93CB4726300C7EF"
+    },
+    {
+        "file":  "roadmaps.json",
+        "Hash":  "F4C5CEBD09D409A08201D22F9F0F534A8E09C0CD999018F6C812F73F02BB4A9E"
+    },
+    {
+        "file":  "sample_calls.json",
+        "Hash":  "BCE4E2E685C04B62DF3113D7C694B41AEAF457208071C011AB7007E0DE3B85C3"
+    },
+    {
+        "file":  "sessions.json",
+        "Hash":  "0F08B53356694DAE1C60B66E7D0FE7D6B4A48C070FBC1B3A23450F7C018607EE"
+    },
+    {
+        "file":  "students.json",
+        "Hash":  "4C7DE3D196011EF06F2CF54CCABFB4E9300E03FB0367BEBE4294538930B35DCB"
+    }
+]
