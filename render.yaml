@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: alcovia-tools
+    runtime: python
+    plan: free
+    repo: https://github.com/HarshSrivastava77/alcovia-tools
+    branch: main
+    buildCommand: uv sync --frozen --no-dev
+    startCommand: uv run --no-sync python -m app
+    healthCheckPath: /tools
+    autoDeployTrigger: off
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PYTHON_VERSION
+        value: 3.12.13
